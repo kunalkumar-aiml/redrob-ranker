@@ -1,0 +1,10 @@
+data/candidates.jsonl
+artifacts/*.pkl
+artifacts/*.npy
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+dist/
+build/
+.env
