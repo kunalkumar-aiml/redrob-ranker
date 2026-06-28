@@ -1,7 +1,7 @@
-team_name: "Kunal-COSMOS"
+team_name: "Infinite Loop"
 primary_contact_name: "Kunal Kumar"
-primary_contact_email: ""          # fill your email
-primary_contact_phone: ""          # fill your phone
+primary_contact_email: "kunalkumar.aiml@gmail.com"          # fill your email
+primary_contact_phone: "9341806005"          # fill your phone
 github_repository_url: "https://github.com/kunalkumar-aiml/redrob-ranker"
 sandbox_link: ""                   # fill after HuggingFace Spaces deploy
 ai_tools_declared:
@@ -9,7 +9,7 @@ ai_tools_declared:
 compute_environment_summary: "Ubuntu 24, Python 3.11, CPU only, 16GB RAM"
 team_members:
   - name: "Kunal Kumar"
-    email: ""                      # fill your email
+    email: "kunalkumar.aiml@gmail.com"                      # fill your email
 methodology_summary: >
   Hybrid two-phase ranking system. Phase 1 (precompute): generate candidate
   text embeddings using all-MiniLM-L6-v2 and extract structured features
